@@ -110,10 +110,3 @@ AG News is a 4-class news-topic classification dataset. The target categories ar
 - Sci/Tech
 
 The notebook loads the labeled AG News data through Hugging Face Datasets and uses the included `test_unlabelled.pkl` file for final prediction generation.
-
-## Notes
-
-- Training is much faster with a GPU.
-- The notebook uses `roberta-base`, which will be downloaded from Hugging Face when first run.
-- The saved CSV contains final predicted labels for the unlabeled test examples.
-- No license file is currently included in this repository.
